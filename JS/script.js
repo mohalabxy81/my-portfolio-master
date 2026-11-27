@@ -372,12 +372,12 @@ document.addEventListener('DOMContentLoaded', () => {
             arabic: "إنشاء وتنفيذ مصانع متكاملة - منطقة كوم أوشيم الصناعية، الفيوم",
             category: "Industrial Construction & Structural Engineering",
             org: "ArteVo Co. (شركة أرتيفو)",
-            desc: "Turnkey structural and civil site engineering for full-scale industrial factory facilities in Kom Oshim Industrial Zone, Fayoum. Encompasses shallow reinforced concrete foundations, structural concrete frames, heavy-duty industrial flooring, and technical office quantity surveying.",
+            desc: "Structural and civil site execution for industrial factory facilities in Kom Oshim Industrial Zone, Fayoum. Encompasses structural skeleton (العظم), foundations, reinforced concrete works, masonry, and technical office quantity surveying per the Egyptian Code (ECP 203) and factory execution specifications.",
             highlights: [
-                "Supervised reinforced concrete foundations (isolated, combined, and raft), tie beams, structural columns, and slabs per approved shop drawings.",
-                "Executed high-tolerance, heavy-duty power-troweled (helicopter) concrete flooring with quartz surface hardeners and elastomeric joint sealants.",
-                "Conducted rebar spacing inspections, cover block verification, formwork verticality checks, slump testing, and compressive cube testing per ECP 203 / ASTM.",
-                "Performed structural shop drawing reviews, Bar Bending Schedules (BBS), concrete quantity takeoff (حصر الكميات), and contractor coordination."
+                "Supervised and executed structural works, concrete skeleton (العظم), foundations, and masonry in strict accordance with the Egyptian Code (ECP 203) and factory execution specifications.",
+                "Conducted quantity surveying (حصر الكميات), rebar spacing inspections, cover block verification, formwork verticality checks, slump testing, and compressive cube testing.",
+                "Supervised and executed interior and exterior finishing works across all stages with strict compliance and quality control.",
+                "Coordinated with contractors and site teams, reviewed engineering drawings, and monitored quality standards throughout all project phases."
             ]
         },
         p6: {
